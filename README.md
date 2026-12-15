@@ -22,7 +22,7 @@ alt="Ajsal"
 
 <br/><br/>
 
-<h2 align="center">⚡ TECHNOLOGIES ⚡</h2>
+  <h2 align="center">⚡ Tools Of My Trade </h2>
 
 <img src="https://skillicons.dev/icons?i=js,nodejs,python,react,html,css,cpp&theme=dark" alt="Technologies"/>
 
